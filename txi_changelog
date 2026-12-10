@@ -1,3 +1,59 @@
+Version 3.0.0
+[ADDED] Support for LRU buses. The TXi can now read air data, attitude, heading and baro from the EZSims LRU Host, and follow the guidance and flight plan of its wired GTN.
+[ADDED] PFD sensor failure annunciations when on the LRU bus: CALIBRATE AHRS/MAG, HDG FAIL, ON ADC2 / ON AHRS2 reversion tags and IAS / ALT / ATTITUDE / HDG compare flags.
+[ADDED-XPLANE ONLY] ADS-B FIS-B simulation network for receiving FIS-B weather data (NEXRAD, CLOUDTOPS)
+[ADDED-PREPAR3D ONLY] ADS-B FIS-B simulation network for receiving FIS-B weather data (METARS)
+[ADDED] WX page now has a FIS-B status panel showing the age of each weather product, and a Datalink Status page.
+[ADDED] WX page menu, legend and range scale now laid out like the real TXi.
+[ADDED] HSI Map, Main Map now show blue taxiway labels.
+[ADDED] HSI Map overlays page (PFD Menu > HSI Setup > Overlays), set up separately from the main map.
+[ADDED] Aural cues for TAWS-A, TAWS-B and HTAWS along with the associated visual cues on the MFD side.
+[ADDED] When on a final approach with the loaded approach in the flight plan, the outline of the selected runway will scale around the runway in SVT and get smaller with distance.
+[ADDED] On the SVT obstacles are now drawn as 3D objects at their real size.
+[ADDED] System admin can now choose the VSI scale size.
+[ADDED] Reset window size button in settings page.
+[ADDED] Weather Radar now has an animated antenna sweep.
+[ADDED] Traffic now simulates a GTS 855 (TCAS I + ADS-B In), including Standby and Test modes and the No Bearing TA banner.
+[ADDED] Traffic settings to choose the installed equipment (ADS-B In, TCAS I or both) and to turn the traffic popup and voice callouts on or off.
+[ADDED] EZSims Autopilot support on the autopilot status bar (AP/YD, active and armed modes).
+[ADDED] EZSims GPS Unit setting (Any / GPS 1 / GPS 2) to choose which GTN’s flight plan to follow in dual GTN installs.
+[ADDED] Flight plan page now shows Departure / Enroute / Arrival / Approach / Missed Approach headers with the procedure names. SID names now show when using TDS.
+[ADDED] Flight plan page altitude constraints are now shown Garmin style. Altitudes used by VNAV are cyan, reference altitudes are white.
+[ADDED-XPLANE ONLY] Flight plan can now be received from the EZSims X-Plane plugin as well as EZSimsHost.
+[ADDED-PREPAR3D ONLY] Flight plan can now be received when P3D is on another PC, from EZSimsHost or the EZSims Flight Plan Feed add-on.
+[P3D] Traffic Page is now working
+[FIXED] Increased render clock speed of SVT and better positional smoothing between frames
+[FIXED] WX map now shows water bodies
+[FIXED] Turning Topo off of main map now shows the water bodies.
+[FIXED] Fixed traffic page so that the range rings circles are now centered with one another
+[FIXED] Fixed runway markings on SVT so it looks closer to the real thing
+[FIXED] Fixed runway markings on map/HSI map so it looks closer to the real thing
+[FIXED] We now make our best guess at which RXP Approach the user has loaded
+[FIXED] Flight plan now draws with a thin grey line for the entire flight plan, a white line for the projected flight plan path for future legs and a magenta line for the active leg.
+[FIXED] Updated VOR/Airport symbols with improved rendering logic for symbol selection.
+[FIXED] Entering full screen mode now makes the footer items on both left and right control PFD items
+[FIXED] User can now modify data fields on the FlightPlanPage
+[FIXED] Fixed UI and added more sub page modes on the Airport details page, Waypoints details page, VOR details page
+[FIXED] Fixed touch hover issue where a button would be highlighted even though the finger was not on the screen
+[FIXED] Weather Radar is now more representative of a GWX-75
+[FIXED] TAWS alert box now only shows the highest priority alert, with warnings above cautions.
+[FIXED] Traffic popup now closes itself if no longer an active threat, and no longer shows on the ground.
+[FIXED] Traffic audible warning only makes one audible alert
+[FIXED] TRAFFIC annunciation on the PFD now clears once no traffic advisories remain.
+[FIXED] Traffic on the HSI map no longer freezes while the MFD is showing another page.
+[FIXED] Flight Plan Footer on the PFD now updates the distance and ETE values at the same time, including in EZSims GPS mode.
+[FIXED] TDS flight plan page now shows the correct flight plan and active waypoint.
+[FIXED] TXi no longer replaces the GTN’s flight plan with an empty one.
+[FIXED] Map page no longer resets to the aircraft location.
+[FIXED] Waypoints sometimes loading in the wrong spot.
+[FIXED] Range rings could be off screen at some zoom levels on the Terrain and WX pages.
+[FIXED] WX map not loading when using a remote Host IP.
+[FIXED] Pages kept running in the background after leaving them, slowing the app down over a long session.
+[FIXED] Jeppesen charts now show the ownship symbol that matches the aircraft type.
+[FIXED] Smoother altitude tape rolling drum.
+
+
+
 Version 2.7.0(10/15/2026)
 [ADDED] Bearing Pointers/Readouts
 [FIXED] Roll Hash 
