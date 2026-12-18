@@ -1,3 +1,14 @@
+Version 3.0.2(12/18/2026)
+Changed TXI launcher logic.
+Updated tick marks on airspeed tape.
+added airspeed trend marker.
+added aircraft config page.
+added advsiory button with messages.
+
+
+Version 3.0.1(12/17/2026)
+TBD
+
 Version 3.0.0
 [ADDED] Support for LRU buses. The TXi can now read air data, attitude, heading and baro from the EZSims LRU Host, and follow the guidance and flight plan of its wired GTN.
 [ADDED] PFD sensor failure annunciations when on the LRU bus: CALIBRATE AHRS/MAG, HDG FAIL, ON ADC2 / ON AHRS2 reversion tags and IAS / ALT / ATTITUDE / HDG compare flags.
