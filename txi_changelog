@@ -1,13 +1,12 @@
 Version 3.0.2(12/23/2026)
-[ADDED] EIS strip. 
-[ADDED] Modifiable engine parampters. 
-[FIXED] Back button logic has been improved. 
-[FIXED] Airway labels on map now render in a smaller footprint, airways labels join when segmenent of the airway share the same geographical geomentry. 
+[ADDED] EIS strip.
+[ADDED] Modifiable engine parameters.
+[FIXED] Back button logic has been improved.
+[FIXED] Airway labels on map now render in a smaller footprint, airways labels join when segment of the airway share the same geographical geometry.
 [ADDED] Runway badges at the end of each runway.
-[ADDED] VNAV constaints now update from manual entry from EZSims GTN-Xi on the flight plan page.
+[ADDED] VNAV constraints now update from manual entry from EZSims GTN-Xi on the flight plan page.
 [ADDED] Loaded airway from the EZSims GTN-Xi now gets shown on TXi flight plan page.
-[ADDED] Active VNAV constraint box on flight plan page now populates with EZSims GTN-Xi VNAV data. 
-
+[ADDED] Active VNAV constraint box on flight plan page now populates with EZSims GTN-Xi VNAV data. 
 
 
 Version 3.0.2(12/18/2026)
