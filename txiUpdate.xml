@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-  <version>3.0.2</version>
-  <url>https://www.mediafire.com/file/fwbrr7n46y8kh0o/EZS_TXi_3.0.2.zip/file</url>
+  <version>3.0.3</version>
+  <url>https://www.mediafire.com/file/2fddo672ak6jg2n/EZS_TXi_3.0.3.zip/file</url>
   <mandatory mode="2">true</mandatory>
   <changelog>https://raw.githubusercontent.com/Greasy-Whale/ezs_txi/refs/heads/main/txi_changelog</changelog>
 </item>
